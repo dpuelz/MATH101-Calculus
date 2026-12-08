@@ -1,3 +1,14 @@
 title: "Calculus"
-description: "MATH 101 — University of Austin, Winter 2027"
-theme: jekyll-theme-minimal
+code: "MATH 101"
+term: "Winter 2027"
+repo: "MATH101-Calculus"
+accent: "#3b4fd8"
+accent_dark: "#8b9bff"
+glyph: "∫"
+blurb: "Change, accumulation, and the mathematics of motion — built on intuition, computation, and applications in science and engineering."
+markdown: kramdown
+kramdown:
+  auto_ids: true
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
