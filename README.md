@@ -70,16 +70,16 @@ There is no class on Monday, February 15 (Presidents' Day).
 
 ## Readings
 
-These readings are optional supplements to the lecture notes from class, for when something is unclear or you would like another explanation.
+These readings supplement the lecture notes from class, for when something is unclear or you would like another explanation.
 
-An optional reference is **Gilbert Strang, _Calculus_, 3rd edition**, freely available from [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/) ([full book](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf)). No textbook is required. For each block, the relevant sections of Strang are collected into one PDF below, together with a few short additional pieces.
+A supplemental reference is **Gilbert Strang, _Calculus_, 3rd edition**, freely available from [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/) ([full book](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf)). No textbook is required. For each block, the relevant sections of Strang are collected into one PDF below, together with a few short additional pieces.
 
 ### Block 1 · Language & the Derivative (Jan 4–13)
 
 Language of mathematics; functions and $$e$$; the derivative as zooming in; proofs of $$(x^n)'$$ and $$(\sin x)'$$. **Quiz 1: Wednesday, January 13.**
 
 - **Strang:** [Block 1 readings](readings/block01_strang.pdf) — §0.1–0.3, §1.1–1.3, §1.5, §2.1–2.4
-- Optional, for the language of mathematics: Richard Hammack, [_Book of Proof_](https://richardhammack.github.io/BookOfProof/Main.pdf), Chapters 1–2 (linked, not excerpted)
+- For the language of mathematics: Richard Hammack, [_Book of Proof_](https://richardhammack.github.io/BookOfProof/Main.pdf), Chapters 1–2 (linked, not excerpted)
 - [Usain Bolt's split times and the power of calculus](https://www.quantamagazine.org/infinite-powers-usain-bolt-and-the-art-of-calculus-20190403/) — Steven Strogatz in Quanta Magazine, on instantaneous speed
 - [An intuitive guide to exponential functions and $$e$$](https://betterexplained.com/articles/an-intuitive-guide-to-exponential-functions-e/) — BetterExplained
 
@@ -119,7 +119,7 @@ Runge–Kutta (RK4) and stability; systems of differential equations and the orb
 
 - **Strang:** [Block 5 readings](readings/block05_strang.pdf) — §6.6, for review of Euler's method, large-step instability, and first-order error
 - Supplement, since Strang does not cover Runge–Kutta methods: MIT 18.03SC, [Further numerical methods](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/b02857236e4c1de27628ed69e2d23dbb_MIT18_03SCF11_s3_5text.pdf) — improved Euler (RK2) and RK4, and how their errors compare
-- Optional: MIT 18.03SC, [Unit IV: First-order systems](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/)
+- MIT 18.03SC, [Unit IV: First-order systems](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/)
 -->
 
 ## Lecture Notes

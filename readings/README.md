@@ -1,8 +1,8 @@
 # MATH 101 readings
 
-These readings are optional supplements to the lecture notes from class, for when something is unclear or you would like another explanation.
+These readings supplement the lecture notes from class, for when something is unclear or you would like another explanation.
 
-Optional reference: Gilbert Strang, *Calculus*, 3rd edition, Wellesley-Cambridge Press, from [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/).
+Supplemental reference: Gilbert Strang, *Calculus*, 3rd edition, Wellesley-Cambridge Press, from [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/).
 
 Each file is an excerpt of the [full book](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf), with a cover page added. In that PDF, the PDF page number is the printed book page number plus 13.
 
