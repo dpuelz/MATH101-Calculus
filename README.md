@@ -70,7 +70,9 @@ There is no class on Monday, February 15 (Presidents' Day).
 
 ## Readings
 
-The main reference is **Gilbert Strang, _Calculus_, 3rd edition**, freely available from [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/) ([full book](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf)). No textbook is required. For each block, the relevant sections of Strang are collected into one PDF below, together with a few short optional pieces.
+These readings are optional supplements to the lecture notes from class, for when something is unclear or you would like another explanation.
+
+An optional reference is **Gilbert Strang, _Calculus_, 3rd edition**, freely available from [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/) ([full book](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf)). No textbook is required. For each block, the relevant sections of Strang are collected into one PDF below, together with a few short additional pieces.
 
 ### Block 1 · Language & the Derivative (Jan 4–13)
 
