@@ -9,6 +9,7 @@ blurb: "Change, accumulation, and the mathematics of motion — built on intuiti
 markdown: kramdown
 kramdown:
   auto_ids: true
+  math_engine: mathjax
 defaults:
   - scope: {path: ""}
     values: {layout: default}

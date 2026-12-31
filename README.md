@@ -15,21 +15,56 @@ An intuitive and practical course in differential and integral calculus, with ap
 
 The course runs in five two-week blocks. Each block has three lectures followed by a quiz, which takes the whole fourth class. There is one homework assignment per block, and a cumulative final exam during finals week.
 
-| Block | Dates | Topic | Quiz |
-|---|---|---|---|
-| 1 | Jan 4–13 | Language & the Derivative | Wed Jan 13 |
+<table>
+<thead>
+<tr>
+<th>Block</th>
+<th>Dates</th>
+<th>Topic</th>
+<th>Quiz</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Jan 4–13</td>
+<td>Language &amp; the Derivative</td>
+<td>Wed Jan 13</td>
+</tr>
 <!--
-| 2 | Jan 18–27 | Differentiation & Approximation | Wed Jan 27 |
+<tr>
+<td>2</td>
+<td>Jan 18–27</td>
+<td>Differentiation &amp; Approximation</td>
+<td>Wed Jan 27</td>
+</tr>
 -->
 <!--
-| 3 | Feb 1–10 | The Integral | Wed Feb 10 |
+<tr>
+<td>3</td>
+<td>Feb 1–10</td>
+<td>The Integral</td>
+<td>Wed Feb 10</td>
+</tr>
 -->
 <!--
-| 4 | Feb 17 – Mar 1 | Integration & Differential Equations | Mon Mar 1 |
+<tr>
+<td>4</td>
+<td>Feb 17 – Mar 1</td>
+<td>Integration &amp; Differential Equations</td>
+<td>Mon Mar 1</td>
+</tr>
 -->
 <!--
-| 5 | Mar 3–15 | Numerical Methods & Systems | Mon Mar 15 |
+<tr>
+<td>5</td>
+<td>Mar 3–15</td>
+<td>Numerical Methods &amp; Systems</td>
+<td>Mon Mar 15</td>
+</tr>
 -->
+</tbody>
+</table>
 
 There is no class on Monday, February 15 (Presidents' Day).
 
@@ -43,12 +78,12 @@ Each block PDF opens with a cover page listing its sections and the license.
 
 ### Block 1 · Language & the Derivative (Jan 4–13)
 
-Language of mathematics; functions and _e_; the derivative as zooming in; proofs of (_x_ⁿ)′ and (sin _x_)′. **Quiz 1: Wednesday, January 13.**
+Language of mathematics; functions and $$e$$; the derivative as zooming in; proofs of $$(x^n)'$$ and $$(\sin x)'$$. **Quiz 1: Wednesday, January 13.**
 
 - **Strang:** [Block 1 readings (PDF)](readings/block01_strang.pdf) — §0.1–0.3, §1.1–1.3, §1.5, §2.1–2.4
 - Optional, for the language of mathematics: Richard Hammack, [_Book of Proof_](https://richardhammack.github.io/BookOfProof/Main.pdf), Chapters 1–2 (linked, not excerpted)
 - [Usain Bolt's split times and the power of calculus](https://www.quantamagazine.org/infinite-powers-usain-bolt-and-the-art-of-calculus-20190403/) — Steven Strogatz in Quanta Magazine, on instantaneous speed
-- [An intuitive guide to exponential functions and _e_](https://betterexplained.com/articles/an-intuitive-guide-to-exponential-functions-e/) — BetterExplained
+- [An intuitive guide to exponential functions and $$e$$](https://betterexplained.com/articles/an-intuitive-guide-to-exponential-functions-e/) — BetterExplained
 
 <!--
 ### Block 2 · Differentiation & Approximation (Jan 18–27)
