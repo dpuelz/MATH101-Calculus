@@ -4,8 +4,6 @@ Main reference: Gilbert Strang, *Calculus*, 3rd edition, Wellesley-Cambridge Pre
 
 Each file is an excerpt of the [full book](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf), with a cover page added. In that PDF, the PDF page number is the printed book page number plus 13.
 
-_Weeks and readings are posted one week in advance._
-
 <table>
 <thead>
 <tr>
