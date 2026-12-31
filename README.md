@@ -74,8 +74,6 @@ _Weeks and readings are posted one week in advance._
 
 The main reference is **Gilbert Strang, _Calculus_, 3rd edition**, freely available from [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/) ([full book PDF](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/mitres_18_001_f17_full_book.pdf)). No textbook is required. For each block, the relevant sections of Strang are collected into one PDF below, together with a few short optional pieces.
 
-Each block PDF opens with a cover page listing its sections and the license.
-
 ### Block 1 · Language & the Derivative (Jan 4–13)
 
 Language of mathematics; functions and $$e$$; the derivative as zooming in; proofs of $$(x^n)'$$ and $$(\sin x)'$$. **Quiz 1: Wednesday, January 13.**
@@ -123,8 +121,6 @@ Runge–Kutta (RK4) and stability; systems of differential equations and the orb
 - Supplement, since Strang does not cover Runge–Kutta methods: MIT 18.03SC, [Further numerical methods (PDF)](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/b02857236e4c1de27628ed69e2d23dbb_MIT18_03SCF11_s3_5text.pdf) — improved Euler (RK2) and RK4, and how their errors compare
 - Optional: MIT 18.03SC, [Unit IV: First-order systems](https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/)
 -->
-
-**Attribution.** The block PDFs are excerpts from Gilbert Strang, _Calculus_, 3rd edition, Wellesley-Cambridge Press, provided by [MIT OpenCourseWare](https://ocw.mit.edu/courses/res-18-001-calculus-fall-2023/), and are licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Selected sections were extracted and a cover page was added; the excerpted pages are otherwise unchanged. The excerpts are redistributed under the same license. The MIT 18.03SC notes are also CC BY-NC-SA 4.0. See [readings/README.md](readings/README.md) for the section and page map.
 
 ## Lecture Notes
 

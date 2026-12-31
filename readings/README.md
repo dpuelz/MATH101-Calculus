@@ -65,9 +65,3 @@ _Weeks and readings are posted one week in advance._
 <!--
 Strang does not cover Runge–Kutta methods or systems of differential equations, and treats Euler's method only briefly (end of §6.6). Blocks 4 and 5 therefore link MIT 18.03SC numerical-methods notes and OpenStax *Calculus Volume 2*, §4.2–4.3, from the course page.
 -->
-
-## License
-
-Excerpts from Gilbert Strang, *Calculus*, 3rd edition, provided by MIT OpenCourseWare, licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-
-Changes made: selected sections were extracted from the full book, and a cover page was added to each excerpt. The excerpted pages themselves are unchanged. These excerpts are redistributed under the same CC BY-NC-SA 4.0 license, for noncommercial use.
